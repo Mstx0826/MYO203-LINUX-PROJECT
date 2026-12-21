@@ -1,0 +1,7 @@
+NAME   FSTYPE UUID                                  SIZE MOUNTPOINTS
+sda                                                  16G 
+├─sda1 vfat   FA19-C104                             300M /boot/efi
+├─sda2 ext2   34a436d2-a2db-4c9e-a5a3-c8840620034f    1G /boot
+├─sda3 ext4   583a6d9d-65a9-4eea-b838-64eef1f528c9 10,7G /
+└─sda4 swap   6a6502d6-54ba-4bf8-a4bd-442a5d2457c1    4G [SWAP]
+sr0                                                1024M 
